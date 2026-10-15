@@ -1,3 +1,7 @@
-AC6 A3 workshop manual:
+AC6 A3 workshop manuals:
 
-[AC6_WS-A3-instructions.pdf](https://github.com/user-attachments/files/33446343/AC6_WS-A3-instructions.pdf)
+PDF version:
+[AC6_WS-A3-instructions.pdf](files/AC6_WS-A3-instructions.pdf)
+
+HTML version:
+[AC6_WS-A3-instructions.html](files/AC6_WS-A3-instructions.html)
